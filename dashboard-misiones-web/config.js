@@ -22,7 +22,7 @@ window.CONFIG = {
        cartografia_arcgis: ["https://…/Misiones_Metropolitanas_WFL1/FeatureServer", "https://…/Capa_nueva/FeatureServer"],
      Para que una URL completa se asigne a una sola misión, usa un objeto: { m1: "https://…", vision: "https://…" }.
      Déjala vacía ("") para usar los archivos de la carpeta datos. */
-  cartografia_arcgis: "https://services9.arcgis.com/kKJR3Qt68ohAWuet/arcgis/rest/services/Misiones_Metropolitanas_WFL1/FeatureServer",
+  cartografia_arcgis: "https://services7.arcgis.com/ijNx96DNqvwR7rbt/arcgis/rest/services/Misiones_Metropolitanas_WFL1/FeatureServer",
 
   fuentes: {
     misiones:   "datos/misiones.csv",
